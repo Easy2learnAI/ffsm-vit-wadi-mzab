@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# Everything the code produces (models, metrics, predictions, statistics)
+results/*
+!results/README.md
+
+# Large or third-party inputs - see data/external/README.md
+data/external/*
+!data/external/README.md
+
+# Backups and editor files
+*.bak
+*~
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

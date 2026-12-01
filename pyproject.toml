@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ffsm"
+version = "1.0.0"
+description = "Interpretable flash flood susceptibility mapping with a Vision Transformer, a Feature-Token Transformer and Random Forest (Wadi M'Zab, Algeria)"
+readme = "README.md"
+requires-python = ">=3.9,<3.12"
+# Exact versions are pinned in requirements.txt; install them first.
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
